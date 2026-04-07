@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>TulparGo</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>TulparGo</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>MinimumOSVersion</key>
+	<string>14.0</string>
+	<key>IOAppUsesNonExemptEncryption</key>
+	<false/>
+
+	<!-- Орын рұқсаттары — ҚАЗАҚША мәтін -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>TulparGo картада орыныңызды анықтау үшін қолданады</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>Жүргізуші ретінде жұмыс істеу үшін орынға рұқсат қажет</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>TulparGo картада орыныңызды анықтау үшін қолданады</string>
+
+	<!-- Камера / Галерея рұқсаттары -->
+	<key>NSCameraUsageDescription</key>
+	<string>Профиль суретін түсіру үшін камераға рұқсат қажет</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Галереядан сурет таңдау үшін рұқсат қажет</string>
+
+	<!-- flutter_map үшін (Google Maps API кілті керек емес!) -->
+	<key>io.flutter.embedded_views_preview</key>
+	<true/>
+</dict>
+</plist>
